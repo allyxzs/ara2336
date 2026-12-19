@@ -14,7 +14,9 @@ Los pasillos permiten recorrer; el acceso de servicio facilita reposición.
 
 ## Capturas y demostración
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Las capturas reales se generan en el [flujo de pruebas](https://github.com/allyxzs/ara2336/actions).
 
